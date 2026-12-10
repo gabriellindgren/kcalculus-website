@@ -9,6 +9,8 @@ Static website for Kcalculus, a minimal calorie tracker for iPhone and iPad, at 
   screenshot run (`today`, `typing`, plus `chart` as a spare) as AVIF with PNG fallbacks.
 - `images/device/` holds Apple's official iPhone 17 Pro Max Silver bezel (scaled to 686 × 1400), the SVG mask of its
   display opening and the Apple Design Resources licence. Same assets and technique as the moonlitcode site.
+- The hero shows the official App Store badge linking to https://apps.apple.com/app/id6843741304, and the
+  `apple-itunes-app` meta tag lets Safari on iPhone offer the app in a Smart App Banner.
 - No JavaScript, cookies, analytics or web fonts.
 - Served by GitHub Pages from `main`; `CNAME` points the custom domain.
 
